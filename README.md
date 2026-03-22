@@ -4,13 +4,13 @@ Welcome to my Data Science and AI portfolio! This repository highlights three ke
 
 ## 🛠️ Featured Projects
 
-### 1. [End-to-End Data Pipeline for E-commerce](https://github.com/bradleysoh/Olist_data_pipeline)
-**Technologies:** Meltano, dbt, BigQuery, DuckDB, Python, Pandas  
-An end-to-end data pipeline built on the Olist Brazilian e-commerce dataset. It extracts raw CSVs using Meltano, models them into fact and dimension tables via dbt and BigQuery, and supports local exploratory data analysis queries using DuckDB.
-
-### 2. [Project VERA (Virtual Engineering Review Agent)](https://github.com/bradleysoh/project_vera)
+### 1. [Project VERA (Virtual Engineering Review Agent)](https://github.com/bradleysoh/project_vera)
 **Technologies:** Python, LangGraph, ChromaDB, Google Gemini, Ollama  
 A powerful Multi-Agent System designed for technical document auditing and compliance across domains like aerospace and semiconductor manufacturing. It features stateful agents, Role-Based Access Control, and multi-backend LLM support (local or cloud) for precise technical discrepancy detection.
+
+### 2. [End-to-End Data Pipeline for E-commerce](https://github.com/bradleysoh/Olist_data_pipeline)
+**Technologies:** Meltano, dbt, BigQuery, DuckDB, Python, Pandas  
+An end-to-end data pipeline built on the Olist Brazilian e-commerce dataset. It extracts raw CSVs using Meltano, models them into fact and dimension tables via dbt and BigQuery, and supports local exploratory data analysis queries using DuckDB.
 
 ### 3. [Singapore Tech Job Market Analysis](https://github.com/bradleysoh/SG_Jobs_Data_Analysis)
 **Technologies:** Python, Streamlit, Plotly, Pandas, NumPy  
